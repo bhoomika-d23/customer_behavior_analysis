@@ -19,58 +19,21 @@ Format: CSV
 Data Type: Shopping Customer Data
 
 Key Attributes:
-
-Customer ID
-
-Gender and Age
-
-Item Purchased
-
-Category
-
-Purchase Amount
-
-Location
-
-Season
-
-Review Rating
-
-Shipping Type
-
-Discount Applied
-
-Previous Purchases
+Customer ID ,Gender and Age ,Item Purchased ,Category ,Purchase Amount ,Location , Season ,Review Rating ,Shipping Type ,Discount Applied ,Previous Purchases
 
 🛠️ Tools & Technologies
 
-Tool
+Python - Data analysis and preprocessing
 
-Purpose
+Pandas & NumPy -Data manipulation and cleaning
 
-Python
+Matplotlib & Seaborn -Exploratory Data Analysis and visualization
 
-Data analysis and preprocessing
+VS Code -Python development
 
-Pandas & NumPy
+Microsoft SQL Server (SSMS) -SQL queries and data analysis
 
-Data manipulation and cleaning
-
-Matplotlib & Seaborn
-
-Exploratory Data Analysis and visualization
-
-Jupyter Notebook / VS Code
-
-Python development
-
-Microsoft SQL Server (SSMS)
-
-SQL queries and data analysis
-
-Power BI
-
-Interactive dashboard development
+Power BI -Interactive dashboard development
 
 🔄 Project Workflow
 
@@ -143,36 +106,6 @@ Customer segmentation.
 Discount and shipping analysis.
 
 Customer review ratings.
-
-Dashboard Preview:
-
-<!-- Add your Power BI dashboard screenshot here -->
-
-
-
-📁 Project Structure
-
-Shopping-Customer-Analysis/
-│
-├── data/
-│   ├── shopping_customers.csv
-│   └── processed_shopping_customers.csv
-│
-├── notebooks/
-│   └── customer_analysis.ipynb
-│
-├── sql/
-│   └── customer_analysis_queries.sql
-│
-├── powerbi/
-│   └── shopping_customer_dashboard.pbix
-│
-├── images/
-│   └── dashboard.png
-│
-└── README.md
-
-Note: Update filenames and folders according to your actual GitHub repository structure.
 
 ▶️ How to Run the Project
 
